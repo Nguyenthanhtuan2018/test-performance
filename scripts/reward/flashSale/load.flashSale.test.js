@@ -16,7 +16,7 @@ export const options = {
   thresholds: {
     http_req_failed:                ['rate<0.02'],
     http_req_duration:              ['p(95)<800'],
-    reward_flashsale_load_duration: ['p(95)<2000'],
+    http_reqs:                      ['rate>3'],
   },
   tags: {
     feature: 'reward',
